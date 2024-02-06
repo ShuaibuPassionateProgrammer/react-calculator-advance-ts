@@ -1,3 +1,4 @@
+import "./styles.css";
 
 const Calculator = () => {
   const [inputvalue, setinputvalue] = useState("");
