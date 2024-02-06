@@ -1,4 +1,3 @@
-import React from "react";
 
 const Calculator = () => {
   const [inputvalue, setinputvalue] = useState("");
